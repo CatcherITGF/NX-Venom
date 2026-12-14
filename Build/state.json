@@ -33,36 +33,36 @@
     "atmosphere": {
       "assets": [
         {
-          "name": "atmosphere-1.12.2-master-4e3f37038+hbl-2.4.5+hbmenu-3.6.1.zip",
-          "size": 4772937,
+          "name": "atmosphere-1.12.3-master-5a18bc2f0+hbl-2.4.5+hbmenu-3.6.1.zip",
+          "size": 4773348,
           "type": "zip"
         },
         {
           "name": "fusee.bin",
-          "size": 112160,
+          "size": 112288,
           "type": "file"
         }
       ],
-      "html_url": "https://github.com/Atmosphere-NX/Atmosphere/releases/tag/1.12.2",
+      "html_url": "https://github.com/Atmosphere-NX/Atmosphere/releases/tag/1.12.3",
       "repo": "Atmosphere-NX/Atmosphere",
-      "revision": "2026-11-11T00:09:15Z",
+      "revision": "2026-12-13T20:45:25Z",
       "source_type": "github-release",
-      "updated_at": "2026-11-12T12:49:57+00:00",
-      "version": "1.12.2"
+      "updated_at": "2026-12-14T16:27:51+00:00",
+      "version": "1.12.3"
     },
     "easy-setup": {
       "assets": [
         {
-          "name": "Easy-setup-main-e87d8f279411.zip",
+          "name": "Easy-setup-main-70d04be81bb0.zip",
           "size": null,
           "type": "zip"
         }
       ],
       "html_url": "https://github.com/dominatorul/Easy-setup/tree/main",
       "repo": "dominatorul/Easy-setup",
-      "revision": "e87d8f2794115afbc84131e4a4a2c471f95f334a",
+      "revision": "70d04be81bb0213b45b3d4e25f9bd29c7eeb7a69",
       "source_type": "github-branch-archive",
-      "updated_at": "2026-11-12T13:13:44+00:00",
+      "updated_at": "2026-12-14T16:28:03+00:00",
       "version": "main"
     },
     "fpslocker": {
@@ -83,32 +83,32 @@
     "hekate": {
       "assets": [
         {
-          "name": "hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
-          "size": 895989,
+          "name": "hekate_ctcaer_6.5.6_Nyx_1.9.5.zip",
+          "size": 896231,
           "type": "zip"
         }
       ],
-      "html_url": "https://github.com/CTCaer/hekate/releases/tag/v6.5.5",
+      "html_url": "https://github.com/CTCaer/hekate/releases/tag/v6.5.6",
       "repo": "CTCaer/hekate",
-      "revision": "2026-11-11T20:49:10Z",
+      "revision": "2026-12-13T16:37:21Z",
       "source_type": "github-release",
-      "updated_at": "2026-11-12T12:49:57+00:00",
-      "version": "v6.5.5"
+      "updated_at": "2026-12-14T16:27:54+00:00",
+      "version": "v6.5.6"
     },
     "horizon-oc": {
       "assets": [
         {
           "name": "dist_ext.zip",
-          "size": 9214252,
+          "size": 9331796,
           "type": "zip"
         }
       ],
-      "html_url": "https://github.com/Horizon-OC/Horizon-OC/releases/tag/2.6.1",
+      "html_url": "https://github.com/Horizon-OC/Horizon-OC/releases/tag/2.6.2",
       "repo": "Horizon-OC/Horizon-OC",
-      "revision": "2026-11-12T12:01:44Z",
+      "revision": "2026-12-13T17:25:58Z",
       "source_type": "github-release",
-      "updated_at": "2026-11-12T12:49:58+00:00",
-      "version": "2.6.1"
+      "updated_at": "2026-12-14T16:27:57+00:00",
+      "version": "2.6.2"
     },
     "lightning": {
       "assets": [
@@ -234,21 +234,21 @@
       "assets": [
         {
           "name": "ovlmenu.ovl",
-          "size": 1077308,
+          "size": 1175612,
           "type": "file"
         },
         {
           "name": "sdout.zip",
-          "size": 937392,
+          "size": 1010222,
           "type": "zip"
         }
       ],
-      "html_url": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.5.4",
+      "html_url": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.6.5",
       "repo": "ppkantorski/Ultrahand-Overlay",
-      "revision": "2026-11-08T17:45:44Z",
+      "revision": "2026-12-06T14:40:25Z",
       "source_type": "github-release",
-      "updated_at": "2026-11-12T12:50:00+00:00",
-      "version": "v2.5.4"
+      "updated_at": "2026-12-14T16:28:01+00:00",
+      "version": "v2.6.5"
     }
   },
   "version": 1
